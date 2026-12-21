@@ -365,6 +365,8 @@ info@luco.co.jp
 
 <div style="text-align: right;">
 
+2026 年 12 月 21 日 改定
+
 2024 年 7 月 2 日 改定
 
 2024 年 2 月 29 日 改定
