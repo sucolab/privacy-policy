@@ -1,6 +1,6 @@
 # プライバシーポリシー
 
-本プライバシーポリシーは、株式会社luco（以下、「運営会社」といいます）が提供する「スコラボ」、「スコマド」、及び「スコアド」を含む「スコラボ」の利用に関連するサービス（以下、「本サービス」といいます。）において、運営会社が本サービスを利用する利用者（以下、「利用者」といいます。）のプライバシーを尊重し、利用者の個人情報を適切に管理、運用することを目的として、本サービスにおける個人情報の取り扱いと責任の所在を明らかにするものです。
+本プライバシーポリシーは、株式会社luco（以下、「運営会社」といいます）が提供する「スコラボ」、「スコマド」、及び「tobaso」を含む「スコラボ」の利用に関連するサービス（以下、「本サービス」といいます。）において、運営会社が本サービスを利用する利用者（以下、「利用者」といいます。）のプライバシーを尊重し、利用者の個人情報を適切に管理、運用することを目的として、本サービスにおける個人情報の取り扱いと責任の所在を明らかにするものです。
 
 ## 第 1 条 定義
 
@@ -272,8 +272,6 @@ Twitter プライバシーポリシー
 
 ### ChatGPT
 
-OpenAI,L.L.C.及び OpenAI OpCo, LLC（米国）
-
 本サービスでは、AI機能の提供のためOpenAI,L.L.C.及びOpenAI OpCo, LLC（以下「OpenAI社」といいます。）の提供するChatGPTを利用します。
 
 運営会社は利用者のサービス内での入力情報をOpenAI社にオンライン上で送信することで提供します。また、OpenAI社は、API利用規約、OpenAIサービス利用規約、使用に関するポリシー及びデータプロセッシングアデンダムに基づいて当該ログデータを管理します。
@@ -336,6 +334,26 @@ MAI Transcribeの規約についての詳細は、下記サイトをご覧くだ
 
 [https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/speech-service/speech-to-text/data-privacy-security](https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/speech-service/speech-to-text/data-privacy-security)
 
+### Soniox
+
+本サービスではAI機能における音声認識・文字起こし機能の提供のためSoniox Inc.（以下「Soniox社」といいます。）のSoniox を利用します。
+
+運営会社は利用者の入力情報をオンライン上で送信することで提供します。また、Soniox社は利用規約、プライバシーポリシーおよびセキュリティとプライバシーに関する規定に基づいて入力ログデータを管理します。
+
+Sonioxの規約についての詳細は、下記サイトをご覧ください。
+
+利用規約
+
+[https://soniox.com/policies/terms-of-service](https://soniox.com/policies/terms-of-service)
+
+プライバシーポリシー
+
+[https://soniox.com/policies/privacy-policy](https://soniox.com/policies/privacy-policy)
+
+セキュリティとプライバシーに関する規定
+
+[https://docs.soniox.com/security-and-privacy](https://docs.soniox.com/security-and-privacy)
+
 ## 第 12 条 プライバシー
 
 運営会社は、第三者による個人情報の取り扱いに関し、次に掲げる場合には一切の責任を負いません。
@@ -364,6 +382,8 @@ info@luco.co.jp
 運営会社は、本プライバシーポリシーについて、事前に利用者へ適切な周知を行うことで、利用者の同意を得ず、改定できるものとします。
 
 <div style="text-align: right;">
+
+2026 年 12 月 27 日 改定
 
 2026 年 12 月 21 日 改定
 
